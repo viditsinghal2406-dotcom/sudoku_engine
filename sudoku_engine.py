@@ -26,6 +26,21 @@ def is_valid(board, row, col, num):
     return True
 
 
+def find_conflict(board):
+    """Return (row, col) of the first given that clashes with another, else None."""
+    for r in range(9):
+        for c in range(9):
+            n = board[r][c]
+            if n == 0:
+                continue
+            board[r][c] = 0
+            ok = is_valid(board, r, c, n)
+            board[r][c] = n
+            if not ok:
+                return r, c
+    return None
+
+
 def find_empty(board):
     for r in range(9):
         for c in range(9):

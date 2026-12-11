@@ -70,6 +70,21 @@ def is_valid(board, row, col, num):
     return True
 
 
+def find_conflict(board):
+    """Return (row, col) of the first given that clashes with another, else None."""
+    for r in range(9):
+        for c in range(9):
+            n = board[r][c]
+            if n == 0:
+                continue
+            board[r][c] = 0
+            ok = is_valid(board, r, c, n)
+            board[r][c] = n
+            if not ok:
+                return r, c
+    return None
+
+
 def find_empty(board):
     for r in range(9):
         for c in range(9):
@@ -341,6 +356,11 @@ def main():
     # Manual solve mode
     if args.solve:
         puzzle = input_board()
+        bad = find_conflict(puzzle)
+        if bad:
+            print(f"\n  ✗ Row {bad[0]+1}, Col {bad[1]+1} clashes with another number "
+                  "in its row, column or box. Puzzle has no solution.\n")
+            return
         print_board(puzzle, puzzle)
         board_copy = copy.deepcopy(puzzle)
         t = time.time()
