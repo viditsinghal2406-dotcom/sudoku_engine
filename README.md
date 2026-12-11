@@ -54,7 +54,11 @@ python sudoku.py            # medium puzzle
 python sudoku.py --easy
 python sudoku.py --hard
 python sudoku.py --solve    # enter your own puzzle to solve
+python sudoku.py --generate # show a puzzle, then reveal its solution
 ```
+
+`--solve` checks your puzzle first: if two numbers clash in a row, column or box,
+it points to the cell instead of searching for a solution that cannot exist.
 
 No installs needed, pure Python stdlib.
 
