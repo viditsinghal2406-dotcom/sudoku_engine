@@ -1,6 +1,6 @@
 """
 Sudoku Engine — core logic
-Used by both CLI (sudoku.py) and web app (app.py)
+Python reference implementation; the same logic is mirrored in index.html (web) and sudoku.py (CLI)
 """
 
 import random

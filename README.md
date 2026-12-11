@@ -1,17 +1,15 @@
 # Sudoku Engine
-### Series 8 - Project 8a
-
 A fully playable Sudoku game with a built-in solver and puzzle generator. Generates unique puzzles at 3 difficulty levels using a backtracking algorithm, no external libraries used.
 
 <br>
 
-<a href="https://viditsinghal2406-dotcom.github.io/s8a_sudoku_engine">
-  <img src="8a_ss.png" alt="Sudoku Engine Preview" width="600"/>
+<a href="https://viditsinghal2406-dotcom.github.io/sudoku-engine">
+  <img src="screenshot.png" alt="Sudoku Engine Preview" width="600"/>
 </a>
 
 <br>
 
-**[▶ Play Live](https://viditsinghal2406-dotcom.github.io/s8a_sudoku_engine)**
+**[▶ Play Live](https://viditsinghal2406-dotcom.github.io/sudoku-engine)**
 
 ---
 
@@ -70,12 +68,6 @@ No installs needed, pure Python stdlib.
 ├── sudoku.py           # CLI version, playable in terminal
 └── README.md
 ```
-
----
-
-## Part of Series 8, CORE
-
-22 pure Python projects covering games, finance tools, and utilities.
 
 ---
 

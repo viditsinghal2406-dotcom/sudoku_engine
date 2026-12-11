@@ -1,7 +1,6 @@
 """
-Series 8 — CORE | Project 8a
-==============================
 Sudoku Engine
+=============
 - Solves any valid Sudoku using backtracking
 - Generates puzzles at Easy / Medium / Hard difficulty
 - Guarantees unique solution for every generated puzzle
@@ -340,7 +339,7 @@ def input_board():
 # ─────────────────────────────────────────────
 
 def main():
-    parser = argparse.ArgumentParser(description="Sudoku Engine — 8a")
+    parser = argparse.ArgumentParser(description="Sudoku Engine")
     group  = parser.add_mutually_exclusive_group()
     group.add_argument("--easy",     action="store_true", help="Easy puzzle")
     group.add_argument("--medium",   action="store_true", help="Medium puzzle (default)")
@@ -350,7 +349,7 @@ def main():
     args = parser.parse_args()
 
     print("\n  ╔══════════════════════════════╗")
-    print("  ║     SUDOKU ENGINE  — 8a      ║")
+    print("  ║        SUDOKU ENGINE         ║")
     print("  ╚══════════════════════════════╝")
 
     # Manual solve mode
