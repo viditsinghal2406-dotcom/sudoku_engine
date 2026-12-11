@@ -3,13 +3,13 @@ A fully playable Sudoku game with a built-in solver and puzzle generator. Genera
 
 <br>
 
-<a href="https://viditsinghal2406-dotcom.github.io/sudoku-engine">
+<a href="https://viditsinghal2406-dotcom.github.io/sudoku_engine">
   <img src="screenshot.png" alt="Sudoku Engine Preview" width="600"/>
 </a>
 
 <br>
 
-**[▶ Play Live](https://viditsinghal2406-dotcom.github.io/sudoku-engine)**
+**[▶ Play Live](https://viditsinghal2406-dotcom.github.io/sudoku_engine)**
 
 ---
 
